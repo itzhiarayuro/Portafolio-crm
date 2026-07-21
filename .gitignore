@@ -1,0 +1,30 @@
+# ── Firebase ──────────────────────────────────────────────────────────────────
+# Never commit real Firebase config — copy firebase-config.example.js and fill it in.
+firebase-config.js
+.firebase/
+.firebaserc
+
+# ── Environment & secrets ─────────────────────────────────────────────────────
+# Firebase Admin SDK service-account keys must NEVER be in a browser project.
+# If you ever use the Admin SDK server-side, keep its key here (ignored):
+*.json
+!firebase.json
+!package.json
+!package-lock.json
+service-account*.json
+*-service-account.json
+*-adminsdk*.json
+
+.env
+.env.*
+!.env.example
+
+# ── OS / editor ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# ── Dependencies ──────────────────────────────────────────────────────────────
+node_modules/
